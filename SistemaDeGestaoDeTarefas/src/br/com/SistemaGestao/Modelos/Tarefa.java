@@ -44,7 +44,7 @@ public class Tarefa {
 
     @Override
     public String toString() {
-        return "Titulo:" + getTitulo() + "Descição: " + getDescricao();
+        return "TITULO : " + titulo + "\nDESCRICAO : " + descricao + "\nSTATUS : " + status + "\n";
     }
 
 

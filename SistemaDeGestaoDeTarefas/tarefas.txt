@@ -1,0 +1,9 @@
+
+TITULO : Limpar 
+DESCRICAO : Limpar a sala de casa
+STATUS : false
+
+TITULO : LEITURA
+DESCRICAO : Terminar e ler catipães da areia
+STATUS : false
+
